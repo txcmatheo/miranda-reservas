@@ -8,9 +8,13 @@
     <link rel="icon" type="image/webp" href="./brand/logo.webp" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Bebas+Neue&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="/miranda-reservas/assets/index-BayDlNx7.js"></script>
-    <link rel="stylesheet" crossorigin href="/miranda-reservas/assets/index-DDzhRwjT.css">
+    <!-- Fuentes sin bloquear el primer pintado -->
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Bebas+Neue&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Bebas+Neue&display=swap" media="print" onload="this.media='all'" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Bebas+Neue&display=swap" /></noscript>
+    <link rel="preload" as="image" href="./brand/logoluz.webp" type="image/webp" />
+    <script type="module" crossorigin src="/miranda-reservas/assets/index-Bcg27A47.js"></script>
+    <link rel="stylesheet" crossorigin href="/miranda-reservas/assets/index-B3_BJn7d.css">
   </head>
   <body>
     <div id="root"></div>
